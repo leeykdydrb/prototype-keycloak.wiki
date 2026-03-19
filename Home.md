@@ -1,4 +1,4 @@
-# Prototype Keycloak 위키
+# Prototype Keycloak WIKI
 
 이 위키는 `prototype-keycloak` 프로젝트를 위한 문서 모음입니다.
 
